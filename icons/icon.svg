@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#2440D8"/>
+  <circle cx="440" cy="70" r="150" fill="#F2B705"/>
+  <g transform="rotate(-7 256 270)">
+    <mask id="perf">
+      <rect x="96" y="122" width="320" height="296" fill="#fff"/>
+      <g fill="#000">
+        <!-- perforations along the four edges -->
+        <g id="h"><circle cx="96" cy="122" r="11"/><circle cx="128" cy="122" r="11"/><circle cx="160" cy="122" r="11"/><circle cx="192" cy="122" r="11"/><circle cx="224" cy="122" r="11"/><circle cx="256" cy="122" r="11"/><circle cx="288" cy="122" r="11"/><circle cx="320" cy="122" r="11"/><circle cx="352" cy="122" r="11"/><circle cx="384" cy="122" r="11"/><circle cx="416" cy="122" r="11"/></g>
+        <use href="#h" y="296"/>
+        <g id="v"><circle cx="96" cy="154" r="11"/><circle cx="96" cy="186" r="11"/><circle cx="96" cy="218" r="11"/><circle cx="96" cy="250" r="11"/><circle cx="96" cy="282" r="11"/><circle cx="96" cy="314" r="11"/><circle cx="96" cy="346" r="11"/><circle cx="96" cy="378" r="11"/></g>
+        <use href="#v" x="320"/>
+      </g>
+    </mask>
+    <rect x="96" y="122" width="320" height="296" fill="#F1F0EA" mask="url(#perf)"/>
+    <!-- the mark: a two-colour disc, like a flag folded into a circle -->
+    <clipPath id="disc"><circle cx="256" cy="270" r="92"/></clipPath>
+    <g clip-path="url(#disc)">
+      <rect x="150" y="170" width="106" height="200" fill="#F2B705"/>
+      <rect x="256" y="170" width="106" height="200" fill="#7FE0B5"/>
+    </g>
+    <circle cx="256" cy="270" r="92" fill="none" stroke="#15161D" stroke-width="16"/>
+  </g>
+  <!-- postmark ring over the stamp -->
+  <g fill="none" stroke="#15161D" stroke-width="7" opacity=".9">
+    <circle cx="378" cy="392" r="78"/>
+    <circle cx="378" cy="392" r="62" stroke-width="3" stroke-dasharray="7 7"/>
+    <path d="M300 372 q20 -10 40 0 t40 0 t40 0 t40 0" stroke-width="5"/>
+    <path d="M300 410 q20 -10 40 0 t40 0 t40 0 t40 0" stroke-width="5"/>
+  </g>
+</svg>
